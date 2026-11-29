@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode } from "react";
 import Countdown from "@/components/Countdown";
 import ImageSlot from "@/components/ImageSlot";
 import Speakers from "@/components/Speakers";
+import Keynote from "@/components/Keynote";
 import {
   event,
   kicker,
@@ -337,6 +338,7 @@ export default function Page() {
         </section>
 
         <Speakers />
+        <Keynote />
 
         {/* ---------- Registration (always visible) ---------- */}
         <section className="section section-fair" id="register">

@@ -178,9 +178,9 @@ export const programmeNote =
 export const keynote = {
   time: "10:20 a.m.",
   topic: "Relevance of Communication Skills in the AI Age",
-  name: "", // add the keynote speaker's name here
-  designation: "", // e.g. "Chief Executive Officer, Company"
-  photo: "", // e.g. "/images/speakers/keynote.jpg"
+  name: "Lalitha Giridhar",
+  designation: "Strategic HR Leader, Sightspectrum",
+  photo: "/images/keynote.jpeg",
 };
 
 export const panel = {

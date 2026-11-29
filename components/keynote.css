@@ -1,0 +1,128 @@
+/* Keynote section. Brand colours only: Loyal Blue, True Maroon, Cool Gray, Fair Gray, white. */
+
+.kn-section {
+  background: var(--white);
+  color: var(--blue);
+  padding-block: clamp(44px, 6vw, 72px);
+}
+.kn-head {
+  text-align: center;
+}
+
+.kn-card {
+  display: grid;
+  gap: 36px;
+  align-items: center;
+  margin-top: clamp(24px, 3.5vw, 40px);
+  padding: clamp(24px, 4.5vw, 56px);
+  background: var(--fair);
+  border-top: 5px solid var(--maroon);
+}
+
+.kn-label {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--maroon);
+}
+.kn-name {
+  margin-top: 12px;
+  font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--blue);
+}
+.kn-name.is-tba {
+  color: var(--gray);
+}
+.kn-desig {
+  margin-top: 10px;
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
+  line-height: 1.4;
+  color: var(--blue);
+}
+
+.kn-topic {
+  margin-top: clamp(24px, 3.5vw, 36px);
+  max-width: 30em;
+  padding-left: 18px;
+  border-left: 3px solid var(--maroon);
+}
+.kn-topic-label {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--maroon);
+}
+.kn-topic-text {
+  margin-top: 6px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: clamp(1.15rem, 1.05rem + 0.6vw, 1.5rem);
+  line-height: 1.3;
+  color: var(--blue);
+}
+
+/* ---------- Framed portrait ---------- */
+.kn-portrait {
+  position: relative;
+  isolation: isolate;
+  margin: 0 auto;
+  width: min(100%, 300px);
+}
+.kn-portrait::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translate(10px, 10px);
+  border: 1.5px solid var(--maroon);
+  z-index: -1;
+}
+.kn-mat {
+  padding: 6px;
+  background: var(--white);
+  border: 1px solid var(--rule);
+}
+.kn-mat img,
+.kn-empty {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+}
+.kn-empty {
+  display: grid;
+  place-items: center;
+  background: var(--fair);
+  color: var(--gray);
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+@media (max-width: 899px) {
+  .kn-card {
+    padding-bottom: 40px;
+  }
+  .kn-portrait {
+    order: -1;
+    margin-bottom: 6px;
+  }
+}
+@media (min-width: 900px) {
+  .kn-card {
+    grid-template-columns: 1.4fr 0.6fr;
+    gap: 64px;
+  }
+  .kn-portrait {
+    margin: 0;
+    justify-self: end;
+  }
+}
