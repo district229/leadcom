@@ -206,7 +206,7 @@ export const panel = {
       photo: "/images/Suganthi.jpeg",
     },
     {
-      name: "Thomas Abraham, DTM",
+      name: "Thomas T Abraham, DTM",
       part: "Debate Moderator",
       designation: "",
       photo: "/images/thomas.jpeg",
