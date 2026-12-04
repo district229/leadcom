@@ -194,10 +194,10 @@ export const panel = {
       photo: "/images/panel3.jpg.jpeg",
     },
     {
-      name: "Gangapriya Chakravarthy",
+      name: "Balamurugan B",
       part: "Panelist",
-      designation: "Managing Director, Ford Motor Private Limited, Chennai",
-      photo: "/images/panel2.jpeg",
+      designation: "Vice President - Learning and Development, Accenture",
+      photo: "/images/bala.jpeg",
     },
     {
       name: "Suganthi Periasamy, DTM",
