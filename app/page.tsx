@@ -373,10 +373,11 @@ export default function Page() {
                 </>
               ) : (
                 <>
-                  <h3>Registration opens soon</h3>
+                  <h3>Registrations are now closed</h3>
                   <p>
-                    More details will be released soon. Save the date in your
-                    calendar and we will share the registration link with you.
+                    Thank you for your interest in {event.name}. If you have
+                    already registered, please watch your inbox for your
+                    confirmation email.
                   </p>
                   <div className="actions actions-center">
                     <a

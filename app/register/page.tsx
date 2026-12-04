@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./register.css";
-import RegisterForm from "@/components/RegisterForm";
+// import RegisterForm from "@/components/RegisterForm";
 import { event } from "@/lib/event";
 
 export const metadata: Metadata = {
@@ -58,7 +58,7 @@ export default function RegisterPage() {
             <a className="reg-back" href="/">
               <span aria-hidden="true">←</span> Event details
             </a>
-            <h1>Reserve your seat</h1>
+            <h1>Registrations closed</h1>
             <p className="reg-sub">
               {event.name}, {event.weekday} {event.day} {event.month} {event.year}. Limited seats only, Register now and Join us to Celebrate Leadership & Communication !
             </p>
@@ -111,7 +111,12 @@ export default function RegisterPage() {
             </aside>
 
             <div className="reg-card" id="form">
-              <RegisterForm />
+              {/*<RegisterForm />*/}
+              <h2>Registrations are now closed</h2>
+              <p>
+                Thank you for your interest in {event.name}. If you have already registered, please
+                watch your inbox for your confirmation email.
+              </p>
             </div>
           </div>
         </section>
