@@ -208,7 +208,7 @@ export const panel = {
     {
       name: "Thomas T Abraham, DTM",
       part: "Debate Moderator",
-      designation: "",
+      designation: "Former Special Director, Corporate Communications, Ashok Leyland Ltd",
       photo: "/images/thomas.jpeg",
     },
   ],
